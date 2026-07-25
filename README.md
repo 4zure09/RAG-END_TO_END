@@ -560,7 +560,7 @@ Không tính khoảng cách tới toàn bộ vector.
 
 Chỉ duyệt qua Neighbor.
 
-Độ chính xác rất cao nhưng nhanh hơn Brute Force rất nhiều.
+Đánh đổi 1 phần độ chính xác nhưng nhanh hơn Brute Force rất nhiều.
 
 ---
 
